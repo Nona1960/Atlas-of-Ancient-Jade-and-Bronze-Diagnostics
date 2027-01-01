@@ -71,6 +71,12 @@
     nav{padding:16px 20px;}
     header.obj-header, main, .catalog-strip{padding-left:20px;padding-right:20px;}
   }
+/* ---- Added: navigation and tables for narrow screens (phones) ---- */
+@media (max-width: 720px) {
+  .navlinks { flex: 1 1 100%; flex-wrap: wrap; gap: 6px 16px; min-width: 0; }
+  table { display: block; overflow-x: auto; max-width: 100%; }
+  .thumb-col > * { min-width: 0; }
+}
 </style>
 </head>
 <body>

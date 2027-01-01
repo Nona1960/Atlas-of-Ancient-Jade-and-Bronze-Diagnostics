@@ -137,13 +137,16 @@ a.cite:hover { border-bottom-style: solid; }
 .dl-link { display: inline-block; border: 1px solid var(--ink); background: var(--ink); color: #fff; text-decoration: none; font-size: var(--text-sm); font-weight: 600; padding: 9px 16px; }
 .dl-link:hover { background: var(--muted2); }
 .dl-note { font-size: var(--text-sm); color: var(--muted); }
-/* narrow screens: the header wraps onto several rows, so it must not stay glued to the top */
-@media (max-width: 900px) {
+/* ---- Added: navigation for narrow screens (tablets and phones) ---- */
+@media (max-width: 980px) {
   .nav-bar { position: static; height: auto; }
-  .nav-bar .container { flex-wrap: wrap; height: auto; padding-top: var(--space-2); padding-bottom: var(--space-2); row-gap: var(--space-2); }
-  .nav-bar__items { flex: 1 1 100%; flex-wrap: wrap; gap: 4px 14px; order: 3; min-width: 0; }
-  .nav-bar__search { flex: 1 1 12rem; min-width: 0; }
+  .nav-bar .container { flex-wrap: wrap; height: auto; padding-top: 8px; padding-bottom: 8px; row-gap: 8px; }
+  .nav-bar .container > nav { flex: 0 0 100%; order: 3; min-width: 0; }
+  .nav-bar__items { flex-wrap: wrap; gap: 4px 14px; min-width: 0; }
+  .nav-bar__wordmark { flex: 0 0 auto; }
+  .nav-bar__search { flex: 1 1 0; min-width: 0; }
   .nav-search-field { flex: 1 1 auto; min-width: 0; width: auto; }
+  .obj-data__value { overflow-wrap: anywhere; }  /* long tokens such as "(heron/falcon/phoenix-related" on 320 px screens */
 }
 @media (max-width: 640px) {
   .framework { padding: var(--space-3); }
